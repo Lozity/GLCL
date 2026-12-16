@@ -1,0 +1,24 @@
+# Linux x86_64 GPU environment. Run from the repository root:
+# conda env create -f environment.yml
+# conda activate glcl
+name: glcl
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9.21
+  - pytorch::pytorch=1.11.0=py3.9_cuda11.3_cudnn8.2.0_0
+  - pytorch::torchvision=0.12.0=py39_cu113
+  - nvidia::cudatoolkit=11.3.1
+  - mkl=2022.1.0
+  - intel-openmp=2022.1.0
+  # Keep the numerical and image libraries aligned with requirements.txt.
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pillow=11.3.0
+  - pip
+  # Includes TensorBoard and tensorboardX for training curves.
+  - pip:
+      - -r requirements.txt

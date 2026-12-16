@@ -1,0 +1,56 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv*/
+venv/
+env/
+.conda/
+*.egg-info/
+build/
+dist/
+
+# Local editors, agent settings and credentials
+.vscode/
+.idea/
+.agents/
+.codex/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+sftp.json
+
+# Training outputs, checkpoints and generated arrays
+/checkpoint/
+/checkpoints/
+/output/
+/outputs/
+/exp/
+/runs/
+/logs/
+/tmp/
+/data/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.npz
+*.npy
+*.log
+events.out.tfevents.*
+.hydra/
+
+# Backups and operating-system metadata
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

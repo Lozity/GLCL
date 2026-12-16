@@ -1,0 +1,11 @@
+name: SSGRL
+loss: bce
+resume_model: null
+inter_distance_weight: 0.05
+inter_example_nums: 100
+prototype_nums: 10
+use_recompute_prototype: true
+compute_prototype_epoch: 5
+eps: 0.05
+generate_label_epoch: 5
+temperature: 10

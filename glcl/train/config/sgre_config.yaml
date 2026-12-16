@@ -1,0 +1,23 @@
+defaults:
+  - dataset: COCO
+  - model: SGRE
+  - _self_
+save_path: ./checkpoint
+save_all_checkpoints: true
+epochs: 30
+start_epoch: 0
+evaluate: false
+seed: 9
+batch_size: 16
+print_freq: 800
+optimizer: AdamW
+lr_scheduler: OneCycleLR
+ema_decay: 0.9997
+lr: 1e-05
+pct_start: 0.2
+weight_decay: 0.0001
+max_epochs: ${epochs}
+crop_size: 448
+scale_size: 512
+workers: 8
+post: null

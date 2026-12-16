@@ -1,0 +1,23 @@
+defaults:
+  - dataset: COCO
+  - model: CTran
+  - _self_
+save_path: ./checkpoint
+save_all_checkpoints: true
+epochs: 20
+start_epoch: 0
+step_epoch: 3
+evaluate: false
+seed: 9
+batch_size: 16
+print_freq: 800
+optimizer: AdamW
+weight_decay: 0.01
+lr_scheduler: StepLR
+gamma: 0.5
+grad_clip: 0.5
+lr: 5e-06
+crop_size: 448
+scale_size: 512
+workers: 8
+post: null

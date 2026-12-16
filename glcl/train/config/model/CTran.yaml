@@ -1,0 +1,12 @@
+name: CTran
+layers: 3
+heads: 4
+dropout: 0.1
+loss: bce
+resume_model: null
+aux_model: null
+prototype_nums: 10
+inter_example_nums: 100
+eps: 0.05
+generate_label_epoch: 5
+temperature: 10

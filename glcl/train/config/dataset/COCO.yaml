@@ -1,0 +1,6 @@
+name: COCO2014
+class_nums: 80
+data_dir: ${oc.env:COCO_ROOT,./data/COCO2014}
+data_category_map: ${dataset.data_dir}/annotations/category.json
+data_vector: ${dataset.data_dir}/annotations/vectors.npy
+prob: 1.0

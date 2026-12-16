@@ -1,0 +1,22 @@
+defaults:
+  - dataset: COCO
+  - model: SSGRL
+  - _self_
+save_path: ./checkpoint
+save_all_checkpoints: true
+epochs: 20
+start_epoch: 0
+step_epoch: 10
+evaluate: false
+seed: 9
+batch_size: 16
+print_freq: 800
+optimizer: Adam
+weight_decay: 0.0
+lr_scheduler: StepLR
+gamma: 0.1
+lr: 1e-05
+crop_size: 448
+scale_size: 512
+workers: 8
+post: null

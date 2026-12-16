@@ -1,0 +1,10 @@
+name: VG
+class_nums: 200
+root: ${oc.env:VG_ROOT,./data/VG}
+data_dir: ${dataset.root}/VG_100K
+data_vector: ${dataset.root}/vg_200_vector.npy
+train_image_list: ${dataset.root}/train_list_98k.txt
+test_image_list: ${dataset.root}/test_list_10k.txt
+train_label: ${dataset.root}/train_labels_200.json
+test_label: ${dataset.root}/test_labels_200.json
+prob: 1.0
