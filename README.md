@@ -1,5 +1,4 @@
-# GLCL
-Global-Local Correlation Learning for Multi-Label Confidence Calibration
+# Global-Local Correlation Learning for Multi-Label Confidence Calibration
 
 Guangsen Luo, Wenyong Zou, Haojie Li, Zhijing Yang, and Tianshui Chen
 
