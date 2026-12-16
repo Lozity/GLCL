@@ -140,7 +140,6 @@ with and without the top-three restriction.
 
 SGRE logs raw mAP and validation loss from the ordinary model. Its calibration
 and precision/recall metrics use the exponential moving average (EMA).
-Training adds 0.4 times the auxiliary head loss to the main head loss by default.
 
 The default run saves every epoch and `checkpoint_best.pth` under
 `checkpoint/<run>/`. Set `save_all_checkpoints=false` to retain just the
