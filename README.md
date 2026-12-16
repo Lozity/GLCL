@@ -181,7 +181,6 @@ the individual training entries.
 
 ## Acknowledgments
 
-Our implementation builds on [DCLR](https://github.com/whwangovo/MLCC-DCLR).
 We thank the authors of DCLR, [SSGRL](https://github.com/HCPLab-SYSU/SSGRL),
 [C-Tran](https://github.com/QData/C-Tran) and [SGRE](https://github.com/jasonseu/SGRE)
 for sharing their implementations. We also thank the
