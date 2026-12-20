@@ -178,32 +178,18 @@ the individual training entries.
   loss. The frozen auxiliary model for downstream runs still updates its
   instance memory once per batch.
 
-  ## Trained Models
+ ## Trained Models
 
-We release representative trained model checkpoints for GLCL via [GitHub Releases](https://github.com/Lozity/GLCL/releases/tag/v1.0).
-
-> **Note on reproducibility:** All results reported in the paper are averaged over three independent runs with random seeds `(9, 42, 123)`. The checkpoints provided below correspond to representative single-run models. Minor numerical variations relative to the three-run averages in the paper are expected due to single-seed variance and hardware/CUDA environment differences.
+We provide representative trained **SSGRL-GLCL** checkpoints on MS-COCO and VG-200 via [GitHub Releases](https://github.com/Lozity/GLCL/releases/tag/v1.0). These checkpoints can be used directly for evaluation on SSGRL and also serve as the auxiliary soft-label generators for calibrating SGRE and C-Tran.
 
 | Dataset | Backbone | Method | Checkpoint |
 | :--- | :--- | :--- | :--- |
 | MS-COCO | SSGRL | GLCL | [glcl_ssgrl_coco.pth](https://github.com/Lozity/GLCL/releases/download/v1.0/glcl_ssgrl_coco.pth) |
-| MS-COCO | SGRE | GLCL | [glcl_sgre_coco.pth](https://github.com/Lozity/GLCL/releases/download/v1.0/glcl_sgre_coco.pth) |
-| MS-COCO | C-Tran | GLCL | [glcl_ctran_coco.pth](https://github.com/Lozity/GLCL/releases/download/v1.0/glcl_ctran_coco.pth) |
 | VG-200 | SSGRL | GLCL | [glcl_ssgrl_vg200.pth](https://github.com/Lozity/GLCL/releases/download/v1.0/glcl_ssgrl_vg200.pth) |
 
-### Quick Evaluation with Released Checkpoints
+> **Note:** Minor numerical differences from the averages are expected across seeds and hardware/CUDA environments.
 
-1. Download the desired checkpoint(s) from the table above and place them under `checkpoints/`:
-   ```text
-   checkpoints/
-   ├── glcl_ssgrl_coco.pth
-   ├── glcl_sgre_coco.pth
-   └── glcl_ctran_coco.pth
-   ```
-2. Run the evaluation script by specifying the checkpoint path (example for SSGRL on MS-COCO):
-   ```bash
-   python scripts/evaluate_ssgrl_reliability.py --checkpoint checkpoints/glcl_ssgrl_coco.pth
-   ```
+Place the downloaded checkpoints under `checkpoints/` and specify the corresponding checkpoint path in the configuration files or scripts for evaluation or auxiliary soft-label generation.
 
 ## Acknowledgments
 
