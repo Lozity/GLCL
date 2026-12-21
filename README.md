@@ -1,6 +1,10 @@
+
 # Global-Local Correlation Learning for Multi-Label Confidence Calibration
 
 Guangsen Luo, Wenyong Zou, Haojie Li, Zhijing Yang, and Tianshui Chen
+
+<img width="4724" height="1968" alt="7535a80d25219893726a08dafcc055b7-0" src="https://github.com/user-attachments/assets/7d908acf-5c01-41d1-94b3-926cdf2e354e" />
+
 
 GLCL uses global and local correlations between labels to calibrate multi-label image classifiers. This repository provides the training and evaluation code for the full GLCL method with SSGRL, C-Tran and SGRE on MS-COCO 2014 and Visual Genome 200 (VG-200).
 
