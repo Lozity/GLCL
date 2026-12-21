@@ -174,8 +174,7 @@ the individual training entries.
   smoothing mass uniformly during the first five epochs. From epoch index 5,
   [FELCL and GCL](glcl/utils/label_smoothing_glcl.py) respectively attend to
   class-specific memory slots and propagate on a fixed graph of image and memory
-  nodes. SSGRL builds its own [recognition graph](glcl/utils/dataloader.py)
-  from training labels. The features used by GLCL precede that propagation.
+  nodes. 
 - The temperature multiplies the scores before softmax. GLCL clips each binary
   target to [0, 1] after accumulating contributions from positive classes.
   Both branches and both memories receive equal weight in the classification
