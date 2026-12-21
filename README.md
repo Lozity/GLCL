@@ -163,7 +163,7 @@ the individual training entries.
 | --- | --- | --- | --- | --- | --- |
 | [SSGRL](glcl/train/config/config.yaml) | Adam | 1e-5 | 0 | StepLR every 10 epochs, gamma 0.1 | 20 |
 | [C-Tran](glcl/train/config/ctran_config.yaml) | AdamW | 5e-6 | 0.01 | StepLR every 3 epochs, gamma 0.5 | 20 |
-| [SGRE](glcl/train/config/sgre_config.yaml) | AdamW | 1e-5 peak | 0.0001 | OneCycleLR per batch | 30 |
+| [SGRE](glcl/train/config/sgre_config.yaml) | AdamW | 1e-5 peak | 0.0001 | OneCycleLR per batch | 20 |
 
 - [SSGRL](glcl/model/SSGRL.py) maintains a bank of 100 positive features per
   class and clusters training features into 10 prototypes per class. It
